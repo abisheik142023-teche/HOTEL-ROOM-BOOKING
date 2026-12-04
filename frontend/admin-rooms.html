@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrandStay Room and Booking Management</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <header>
+        <h2>GrandStay Admin</h2>
+        <nav><a href="admin-dashboard.html">Dashboard</a><button id="logoutButton">Logout</button></nav>
+    </header>
+    <main>
+        <div class="top-row">
+            <div><h1>Room Management</h1><p>Manage room inventory and confirmed reservations.</p></div>
+            <button id="addRoomButton">+ Add Room</button>
+        </div>
+        <p id="message" role="status"></p>
+
+        <section class="panel section-panel">
+            <div class="top-row"><h2>Active Rooms</h2><span class="muted">Includes rooms occupied today</span></div>
+            <div id="availableRoomContainer" class="room-container"><p>Loading rooms...</p></div>
+        </section>
+
+        <section class="panel section-panel">
+            <div class="top-row"><h2>Booking Management &amp; History</h2><span class="muted">Current, future, completed and cancelled reservations</span></div>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr>
+                        <th>Booking ID</th><th>Room</th><th>Type</th><th>Capacity</th>
+                        <th>Customer</th><th>Contact</th><th>Check-in</th><th>Check-out</th>
+                        <th>Nights</th><th>Price / Night</th><th>Total</th><th>Status</th><th>Actions</th>
+                    </tr></thead>
+                    <tbody id="bookingsBody"><tr><td colspan="13">Loading bookings...</td></tr></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="panel section-panel">
+            <h2>Inactive Rooms</h2>
+            <div id="inactiveRoomContainer" class="room-container"><p>Loading rooms...</p></div>
+        </section>
+
+        <section id="roomFormSection" class="panel room-form">
+            <h2 id="formTitle">Add Room</h2>
+            <form id="roomForm">
+                <div class="form-grid">
+                    <div><label for="roomid">Room ID</label><input type="number" id="roomid" min="1" required></div>
+                    <div><label for="roomtype">Room Type</label><select id="roomtype"><option value="AC">AC</option><option value="NON-AC">NON-AC</option></select></div>
+                    <div><label for="capacity">Guest Capacity</label><select id="capacity"><option value="1">1 Guest</option><option value="2">2 Guests</option><option value="3">3 Guests</option><option value="4">4 Guests</option></select></div>
+                    <div><label for="price">Price Per Night (₹)</label><input type="number" id="price" min="1" step="0.01" required></div>
+                    <div class="full"><label class="inline"><input type="checkbox" id="availability" checked> Active and open for new bookings</label></div>
+                </div>
+                <div class="form-buttons"><button type="submit" id="saveButton">Save Room</button><button type="button" class="secondary" id="cancelButton">Cancel</button></div>
+            </form>
+        </section>
+    </main>
+    <script src="admin-rooms.js"></script>
+</body>
+</html>

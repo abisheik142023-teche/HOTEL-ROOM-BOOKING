@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrandStay Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <header>
+        <h2>GrandStay Admin</h2>
+        <nav><a href="admin-rooms.html">Room Management</a><button id="logoutButton">Logout</button></nav>
+    </header>
+    <main>
+        <h1>Dashboard Overview</h1>
+        <p>Manage rooms and review booking history.</p>
+        <section class="summary summary-four">
+            <div><h3>Total Rooms</h3><p id="totalRooms">...</p></div>
+            <div><h3>Available Today</h3><p id="availableRooms">...</p></div>
+            <div><h3>Booked Today</h3><p id="bookedRooms">...</p></div>
+            <div><h3>Total Bookings</h3><p id="totalBookings">...</p></div>
+        </section>
+        <section class="panel">
+            <h2>Room and Booking Management</h2>
+            <p>View available and inactive rooms, edit room details, review all bookings and cancel confirmed reservations.</p>
+            <a class="button-link" href="admin-rooms.html">Open Management</a>
+        </section>
+        <p id="message" role="status"></p>
+    </main>
+    <script src="admin-dashboard.js"></script>
+</body>
+</html>

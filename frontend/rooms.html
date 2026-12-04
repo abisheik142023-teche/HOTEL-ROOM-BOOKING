@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Rooms - GrandStay Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">GrandStay Hotel</h2>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section">
+        <h2>Available Rooms</h2>
+        <p>Choose a room based on your needs and budget.</p>
+    </section>
+
+    <section class="box">
+        <h2>Your Search Details</h2>
+        <p>Check-in: <span id="showCheckIn"></span></p>
+        <p>Check-out: <span id="showCheckOut"></span></p>
+        <p>Room Type: <span id="showRoomType"></span></p>
+        <p>Guests: <span id="showGuests"></span></p>
+    </section>
+
+    <section class="section">
+        <h2>Our Rooms</h2>
+        <div id="roomList">
+            <p>Loading rooms...</p>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h3>GrandStay Hotel</h3>
+        <p>Comfortable Rooms. Reasonable Prices. Friendly Service.</p>
+        <p>Contact: grandstay@example.com</p>
+        <p>&copy; 2026 GrandStay. All Rights Reserved.</p>
+    </footer>
+
+    <script src="rooms.js"></script>
+</body>
+</html>

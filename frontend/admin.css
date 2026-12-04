@@ -1,0 +1,59 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background: #f3f5f8; min-height: 100vh; color: #263445; }
+header { background: #173b63; color: #fff; padding: 17px 30px; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
+header nav { display: flex; align-items: center; gap: 18px; }
+header a { color: #fff; text-decoration: none; }
+main { max-width: 1380px; margin: auto; padding: 30px; }
+main h1 { color: #173b63; margin-bottom: 8px; }
+main > p { color: #687586; margin-bottom: 22px; }
+button, .button-link { border: 0; border-radius: 5px; padding: 10px 15px; background: #173b63; color: white; font-size: 14px; cursor: pointer; text-decoration: none; display: inline-block; }
+button:hover, .button-link:hover { background: #245887; }
+button:disabled { opacity: .6; cursor: not-allowed; }
+header button { background: #fff; color: #173b63; font-weight: bold; }
+.summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 24px 0; }
+.summary-four { grid-template-columns: repeat(4, 1fr); }
+.summary div, .panel { background: #fff; padding: 22px; border-radius: 8px; box-shadow: 0 2px 9px rgba(20, 40, 60, .07); }
+.summary h3 { color: #687586; font-size: 15px; margin-bottom: 12px; }
+.summary p { color: #173b63; font-size: 29px; font-weight: bold; }
+.panel h2, .panel h3 { color: #173b63; margin-bottom: 12px; }
+.panel p { color: #647184; margin-bottom: 16px; }
+.top-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+.top-row h2 { margin: 0; color: #173b63; }
+.muted { color: #758195; font-size: 13px; }
+#message { color: #a32626; margin: 14px 0; min-height: 18px; }
+.section-panel { margin: 24px 0; }
+.room-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 16px; }
+.room-card { background: #fff; border: 1px solid #e2e7ed; padding: 17px; border-radius: 7px; }
+.room-card h3 { color: #173b63; margin-bottom: 10px; }
+.room-card p { font-size: 14px; color: #485668; margin: 7px 0; }
+.card-actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+.card-actions button { padding: 8px 10px; }
+.secondary { background: #64748b; }
+.secondary:hover { background: #475569; }
+.danger { background: #a83a3a; }
+.danger:hover { background: #862c2c; }
+.status { font-size: 12px; font-weight: bold; }
+.confirmed { color: #187044; }
+.cancelled { color: #9a3d32; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 1100px; font-size: 13px; }
+th, td { text-align: left; padding: 11px 10px; border-bottom: 1px solid #e7ebf0; vertical-align: top; }
+th { background: #f2f5f8; color: #34465a; white-space: nowrap; }
+td button { margin: 2px; white-space: nowrap; padding: 7px 9px; font-size: 12px; }
+.room-form { display: none; margin: 25px 0; }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px; }
+.form-grid label { display: block; font-weight: bold; font-size: 14px; margin-bottom: 6px; }
+.form-grid input, .form-grid select { width: 100%; padding: 10px; border: 1px solid #cbd3dc; border-radius: 5px; font-size: 14px; }
+.form-grid .inline { display: flex; align-items: center; gap: 9px; font-weight: normal; }
+.form-grid .inline input { width: auto; }
+.full { grid-column: 1 / -1; }
+.form-buttons { display: flex; gap: 10px; margin-top: 18px; }
+.login-box { max-width: 400px; margin: 80px auto; padding: 34px; background: white; border-radius: 9px; box-shadow: 0 5px 22px rgba(0,0,0,.1); }
+.login-box h1 { color: #173b63; margin-bottom: 7px; }
+.login-box p { color: #687586; margin: 14px 0; }
+.login-box label { display: block; font-weight: bold; margin: 12px 0 6px; }
+.login-box input { width: 100%; padding: 11px; border: 1px solid #cbd3dc; border-radius: 5px; }
+.login-box button { width: 100%; margin-top: 18px; }
+.login-box a { display: inline-block; margin-top: 18px; color: #173b63; }
+@media (max-width: 800px) { main { padding: 16px; } .summary-four { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .summary, .summary-four, .form-grid { grid-template-columns: 1fr; } header { padding: 15px; } }

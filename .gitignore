@@ -1,0 +1,14 @@
+# Java build output
+backend/out/
+*.class
+
+# Local environment and secrets
+.env
+.env.*
+
+# IDE and operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
